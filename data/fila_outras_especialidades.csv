@@ -1,0 +1,57 @@
+ano,mes,data,data_painel,especialidade,fila,status_fila
+2023,3,2023-03-01,2023-04-01,SM Álcool e Drogas,26,informado
+2023,3,2023-03-01,2023-04-01,SM Transexualidade Hospitalar,520,informado
+2023,3,2023-03-01,2023-04-01,Psiquiatria Psicoterapia,80,informado
+2023,3,2023-03-01,2023-04-01,Psiquiatria Prejuízo Cognitivo no Idoso,42,informado
+2023,3,2023-03-01,2023-04-01,Atendimento TEA,,especialidade_ausente_no_relatorio
+2023,3,2023-03-01,2023-04-01,Pediatria Distúrbio do Desenvolvimento,1141,informado
+2023,3,2023-03-01,2023-04-01,Reabilitação Intelectual,2191,informado
+2024,3,2024-03-01,2024-04-01,SM Álcool e Drogas,4,informado
+2024,3,2024-03-01,2024-04-01,SM Transexualidade Hospitalar,366,informado
+2024,3,2024-03-01,2024-04-01,Psiquiatria Psicoterapia,95,informado
+2024,3,2024-03-01,2024-04-01,Psiquiatria Prejuízo Cognitivo no Idoso,92,informado
+2024,3,2024-03-01,2024-04-01,Atendimento TEA,808,informado
+2024,3,2024-03-01,2024-04-01,Pediatria Distúrbio do Desenvolvimento,994,informado
+2024,3,2024-03-01,2024-04-01,Reabilitação Intelectual,2469,informado
+2024,6,2024-06-01,2024-07-01,SM Álcool e Drogas,2,informado
+2024,6,2024-06-01,2024-07-01,SM Transexualidade Hospitalar,418,informado
+2024,6,2024-06-01,2024-07-01,Psiquiatria Psicoterapia,149,informado
+2024,6,2024-06-01,2024-07-01,Psiquiatria Prejuízo Cognitivo no Idoso,124,informado
+2024,6,2024-06-01,2024-07-01,Atendimento TEA,781,informado
+2024,6,2024-06-01,2024-07-01,Pediatria Distúrbio do Desenvolvimento,965,informado
+2024,6,2024-06-01,2024-07-01,Reabilitação Intelectual,2893,informado
+2024,9,2024-09-01,2024-10-01,SM Álcool e Drogas,3,informado
+2024,9,2024-09-01,2024-10-01,SM Transexualidade Hospitalar,466,informado
+2024,9,2024-09-01,2024-10-01,Psiquiatria Psicoterapia,174,informado
+2024,9,2024-09-01,2024-10-01,Psiquiatria Prejuízo Cognitivo no Idoso,143,informado
+2024,9,2024-09-01,2024-10-01,Atendimento TEA,738,informado
+2024,9,2024-09-01,2024-10-01,Pediatria Distúrbio do Desenvolvimento,925,informado
+2024,9,2024-09-01,2024-10-01,Reabilitação Intelectual,3213,informado
+2025,3,2025-03-01,2025-04-01,SM Álcool e Drogas,20,informado
+2025,3,2025-03-01,2025-04-01,SM Transexualidade Hospitalar,586,informado
+2025,3,2025-03-01,2025-04-01,Psiquiatria Psicoterapia,141,informado
+2025,3,2025-03-01,2025-04-01,Psiquiatria Prejuízo Cognitivo no Idoso,109,informado
+2025,3,2025-03-01,2025-04-01,Atendimento TEA,741,informado
+2025,3,2025-03-01,2025-04-01,Pediatria Distúrbio do Desenvolvimento,739,informado
+2025,3,2025-03-01,2025-04-01,Reabilitação Intelectual,3845,informado
+2025,9,2025-09-01,2025-10-01,SM Álcool e Drogas,79,informado
+2025,9,2025-09-01,2025-10-01,SM Transexualidade Hospitalar,632,informado
+2025,9,2025-09-01,2025-10-01,Psiquiatria Psicoterapia,125,informado
+2025,9,2025-09-01,2025-10-01,Psiquiatria Prejuízo Cognitivo no Idoso,85,informado
+2025,9,2025-09-01,2025-10-01,Atendimento TEA,743,informado
+2025,9,2025-09-01,2025-10-01,Pediatria Distúrbio do Desenvolvimento,619,informado
+2025,9,2025-09-01,2025-10-01,Reabilitação Intelectual,4352,informado
+2026,3,2026-03-01,2026-04-01,SM Álcool e Drogas,63,informado
+2026,3,2026-03-01,2026-04-01,SM Transexualidade Hospitalar,724,informado
+2026,3,2026-03-01,2026-04-01,Psiquiatria Psicoterapia,89,informado
+2026,3,2026-03-01,2026-04-01,Psiquiatria Prejuízo Cognitivo no Idoso,77,informado
+2026,3,2026-03-01,2026-04-01,Atendimento TEA,1578,informado
+2026,3,2026-03-01,2026-04-01,Pediatria Distúrbio do Desenvolvimento,315,informado
+2026,3,2026-03-01,2026-04-01,Reabilitação Intelectual,3793,informado
+2026,9,2026-09-01,2026-10-01,SM Álcool e Drogas,73,informado
+2026,9,2026-09-01,2026-10-01,SM Transexualidade Hospitalar,810,informado
+2026,9,2026-09-01,2026-10-01,Psiquiatria Psicoterapia,50,informado
+2026,9,2026-09-01,2026-10-01,Psiquiatria Prejuízo Cognitivo no Idoso,9,informado
+2026,9,2026-09-01,2026-10-01,Atendimento TEA,,nao_extraido
+2026,9,2026-09-01,2026-10-01,Pediatria Distúrbio do Desenvolvimento,214,informado
+2026,9,2026-09-01,2026-10-01,Reabilitação Intelectual,2365,informado
