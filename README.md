@@ -1,3 +1,5 @@
+[Acessar o Observatório de Acesso à Saúde Mental](https://fila-saude-mental-dashboard.streamlit.app)
+
 ## Sobre os dados
 
 Este projeto utiliza dados públicos e agregados disponibilizados pela Secretaria Municipal de Saúde de Porto Alegre, por meio do Portal da Transparência e do sistema GERCON.
