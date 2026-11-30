@@ -1,0 +1,62 @@
+.stMain .block-container {
+    max-width: 76rem;
+    padding-top: 3.5rem;
+    padding-bottom: 3rem;
+}
+
+.observatory-header {
+    box-sizing: border-box;
+    padding: clamp(1.4rem, 5vw, 3.75rem);
+    border-radius: 1.25rem;
+    background:
+        radial-gradient(ellipse at 97% 12%, #1a796d 0%, transparent 53%),
+        linear-gradient(135deg, #102d35, #124c4c);
+    color: #f3faf9;
+}
+
+.observatory-header .observatory-project {
+    margin: 0 0 0.9rem;
+    color: #a5e8d8;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+}
+
+.observatory-header h1 {
+    max-width: 16em;
+    margin: 0;
+    padding: 0;
+    color: inherit;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 730;
+    letter-spacing: -0.045em;
+    line-height: 1.06;
+}
+
+.observatory-header .observatory-intro {
+    max-width: 37rem;
+    margin: 1rem 0 0;
+    color: #d2eeeb;
+    font-size: clamp(0.95rem, 2vw, 1.12rem);
+    line-height: 1.55;
+}
+
+:is(.st-key-queue_filters, .st-key-queue_comparison, .st-key-monthly_queue, .st-key-specialty_queue)
+    [data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stVerticalBlockBorderWrapper"]:is(
+    .st-key-queue_filters, .st-key-queue_comparison, .st-key-monthly_queue, .st-key-specialty_queue
+) {
+    border-radius: 1rem;
+}
+
+:is(.st-key-queue_filters, .st-key-queue_comparison, .st-key-monthly_queue, .st-key-specialty_queue) h3 {
+    font-size: clamp(1.15rem, 2vw, 1.5rem);
+    letter-spacing: -0.02em;
+}
+
+@media (max-width: 640px) {
+    .stMain .block-container {
+        padding: 3rem 1rem 2rem;
+    }
+}
